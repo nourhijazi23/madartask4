@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تعديل محتوى الموقع | مدار تك</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/site.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="content-admin editor-theme">
+    <header class="editor-topbar">
+        <a href="../html/index.html" class="editor-brand">
+            <img src="../assets/images/logo.png" alt="مدار تك">
+            <span><strong>MADAR TECH</strong><small id="dashboardMode">محرر المحتوى</small></span>
+        </a>
+        <nav class="editor-nav" aria-label="التنقل بين أقسام المحتوى">
+            <a href="#general" class="active">عام</a>
+            <a href="#hero">المقدمة</a>
+            <a href="#about">من نحن</a>
+            <a href="#contact">التواصل</a>
+        </nav>
+        <div class="editor-header-actions">
+            <div class="editor-user" id="editorUser" hidden>
+                <img src="../assets/images/default-avatar.svg" alt="">
+                <span id="editorUserName"></span>
+            </div>
+            <a href="../html/index.html" class="editor-preview"><i class="fas fa-eye"></i> معاينة</a>
+            <button id="logoutButton" class="editor-icon-button editor-logout-button" type="button" aria-label="تسجيل الخروج">
+                <i class="fas fa-arrow-right-from-bracket" aria-hidden="true"></i>
+                <span>تسجيل الخروج</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="editor-workspace">
+        <div class="editor-page-heading">
+            <div>
+                <span>الموقع الرئيسي</span>
+                <h1>تعديل محتوى الصفحة</h1>
+            </div>
+            <div class="editor-save-area">
+                <span id="saveStatus" class="save-status">لا توجد تغييرات غير محفوظة</span>
+                <button id="saveSettings" class="editor-save-button" type="submit" form="contentForm">
+                    حفظ التغييرات
+                </button>
+            </div>
+        </div>
+
+        <p id="dashboardNotice" class="admin-notice" role="status" aria-live="polite"></p>
+        <form id="contentForm" class="editor-layout">
+            <section class="editor-panel" id="general">
+                <div class="editor-panel-title">
+                    <span>01</span>
+                    <div><h2>المعلومات العامة</h2><p>الهوية الأساسية للموقع.</p></div>
+                </div>
+                <div class="editor-field">
+                    <label for="settingSiteName">اسم الموقع</label>
+                    <input id="settingSiteName" class="form-control" type="text" value="MADAR TECH">
+                </div>
+            </section>
+
+            <section class="editor-panel" id="hero">
+                <div class="editor-panel-title">
+                    <span>02</span>
+                    <div><h2>القسم الرئيسي</h2><p>العنوان والوصف والصورة الظاهرة في المقدمة.</p></div>
+                </div>
+                <div class="editor-grid">
+                    <div class="editor-field">
+                        <label for="settingHeroBadge">شريط التمييز</label>
+                        <input id="settingHeroBadge" class="form-control" type="text" value="البيئة المثالية للإبداع والتطوير">
+                    </div>
+                    <div class="editor-field">
+                        <label for="settingHeroTitleMain">عنوان المقدمة الرئيسي</label>
+                        <input id="settingHeroTitleMain" class="form-control" type="text" value="مساحتك الخاصة للعمل">
+                    </div>
+                    <div class="editor-field">
+                        <label for="settingHeroTitleHighlight">الجزء الملوّن من العنوان</label>
+                        <input id="settingHeroTitleHighlight" class="form-control" type="text" value="والابتكار التكنولوجي">
+                    </div>
+                    <div class="editor-field editor-field-wide">
+                        <label for="settingHeroDesc">وصف المقدمة</label>
+                        <textarea id="settingHeroDesc" class="form-control" rows="4">نجمع بين بيئة العمل المشتركة المجهزة بأحدث التقنيات، والقهوة الاختصاص، والتدريب التكنولوجي المتقدم لتمكين الشباب والشركات الناشئة.</textarea>
+                    </div>
+                    <div class="editor-field editor-field-wide">
+                        <label for="settingHeroImg">صورة المقدمة</label>
+                        <div class="editor-image-row">
+                            <input id="settingHeroImg" class="form-control" type="text" value="../assets/images/hero-img.jpeg">
+                            <div class="editor-image-preview"><img id="heroImagePreview" src="../assets/images/hero-img.jpeg" alt="معاينة المقدمة"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="editor-panel" id="about">
+                <div class="editor-panel-title">
+                    <span>03</span>
+                    <div><h2>الرسالة والرؤية</h2><p>المحتوى الذي يظهر في قسم من نحن.</p></div>
+                </div>
+                <div class="editor-grid">
+                    <div class="editor-field">
+                        <label for="settingAboutMission">الرسالة</label>
+                        <textarea id="settingAboutMission" class="form-control" rows="6">تقديم خدمات مساحات العمل المشتركة وتطوير المهارات الرقمية بأعلى معايير الجودة، مع توفير بيئة مريحة تدعم الابتكار والنمو المهني المستمر.</textarea>
+                    </div>
+                    <div class="editor-field">
+                        <label for="settingAboutVision">الرؤية</label>
+                        <textarea id="settingAboutVision" class="form-control" rows="6">أن نكون المركز الإقليمي الرائد في دعم وتطوير الكفاءات التكنولوجية وتوفير المساحات الإبداعية للرياديين والمستقلين.</textarea>
+                    </div>
+                </div>
+            </section>
+
+            <section class="editor-panel" id="contact">
+                <div class="editor-panel-title">
+                    <span>04</span>
+                    <div><h2>بيانات التواصل</h2><p>المعلومات الظاهرة في تذييل وطرفي الصفحة.</p></div>
+                </div>
+                <div class="editor-grid">
+                    <div class="editor-field editor-field-wide">
+                        <label for="settingAddress">العنوان</label>
+                        <input id="settingAddress" class="form-control" type="text" value="فلسطين - قطاع غزة - المركز الرئيسي">
+                    </div>
+                    <div class="editor-field">
+                        <label for="settingPhone">رقم الهاتف</label>
+                        <input id="settingPhone" class="form-control" type="text" value="+970 59 000 0000">
+                    </div>
+                    <div class="editor-field">
+                        <label for="settingEmail">البريد الإلكتروني</label>
+                        <input id="settingEmail" class="form-control" type="email" value="info@madartech.ps">
+                    </div>
+                    <div class="editor-field editor-field-wide">
+                        <label for="settingWhatsapp">رقم واتساب الدولي</label>
+                        <input id="settingWhatsapp" class="form-control" type="text" inputmode="numeric" value="970590000000">
+                    </div>
+                </div>
+            </section>
+        </form>
+    </main>
+
+    <script src="../assets/js/database.js"></script>
+    <script src="../assets/js/dashboard.js"></script>
+</body>
+</html>

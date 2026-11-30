@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدار تك | تسجيل الدخول</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="login-page">
+    <main class="login-shell">
+        <section class="login-brand-panel">
+            <a href="../html/index.html" class="login-brand">
+                <img src="../assets/images/logo.png" alt="شعار مدار تك">
+                <span>MADAR <strong>TECH</strong></span>
+            </a>
+            <div class="login-brand-copy">
+                <span class="login-kicker">لوحة إدارة المحتوى</span>
+                <h1>مساحتك لإدارة<br>هوية الموقع</h1>
+                <p>أنشئ حسابًا لمعاينة المحتوى. التعديل والحفظ متاحان لحساب المدير فقط.</p>
+            </div>
+            <a class="login-back-link" href="../html/index.html">العودة إلى الموقع ←</a>
+        </section>
+
+        <section class="login-form-panel">
+            <div class="login-card">
+                <div class="auth-tabs" role="tablist" aria-label="تسجيل الدخول أو إنشاء حساب">
+                    <button type="button" class="auth-tab active" data-auth-tab="login">تسجيل الدخول</button>
+                    <button type="button" class="auth-tab" data-auth-tab="register">إنشاء حساب</button>
+                </div>
+                <form id="loginForm" class="auth-form active">
+                    <div class="login-heading">
+                        <span>مرحبًا بعودتك</span>
+                        <h2>تسجيل الدخول</h2>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginEmail">اسم المستخدم أو البريد الإلكتروني</label>
+                        <input class="form-control" id="loginEmail" type="text" autocomplete="username" placeholder="أدخل اسم المستخدم أو البريد الإلكتروني" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">كلمة المرور</label>
+                        <div class="password-field">
+                            <input class="form-control" id="loginPassword" type="password" autocomplete="current-password" placeholder="••••••••" required>
+                            <button type="button" class="password-toggle" data-password-for="loginPassword" aria-label="إظهار كلمة المرور">عرض</button>
+                        </div>
+                    </div>
+                    <button class="login-submit" type="submit">الدخول إلى لوحة المحتوى</button>
+                    <p id="loginMessage" class="form-message" role="alert" aria-live="polite"></p>
+                </form>
+                <form id="registerForm" class="auth-form">
+                    <div class="login-heading">
+                        <span>حساب جديد</span>
+                        <h2>إنشاء حساب جديد</h2>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerName">الاسم الكامل</label>
+                        <input class="form-control" id="registerName" type="text" autocomplete="name" placeholder="اسمك الكامل" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerEmail">البريد الإلكتروني</label>
+                        <input class="form-control" id="registerEmail" type="email" autocomplete="username" placeholder="name@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerPassword">كلمة المرور</label>
+                        <div class="password-field">
+                            <input class="form-control" id="registerPassword" type="password" autocomplete="new-password" minlength="6" placeholder="ستة أحرف على الأقل" required>
+                            <button type="button" class="password-toggle" data-password-for="registerPassword" aria-label="إظهار كلمة المرور">عرض</button>
+                        </div>
+                    </div>
+                    <button class="login-submit" type="submit">إنشاء حساب</button>
+                    <p id="registerMessage" class="form-message" role="alert" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <script src="../assets/js/database.js"></script>
+    <script src="../assets/js/auth.js"></script>
+</body>
+</html>
